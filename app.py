@@ -1,7 +1,7 @@
 import joblib
 import streamlit as st
 
-model = joblib.load(r"model\model_logistic_regression.pkl")
+model = joblib.load("model/model_logistic_regression.pkl")
 tfidf = joblib.load("model/tfidf_vectorizer.pkl")
 
 st.title("Aplikasi Klasifikasi Komentar Publik")
